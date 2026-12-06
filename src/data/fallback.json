@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "locale": "ja",
+  "worldSource": "treasures.json#world",
+  "base": {
+    "value": 20,
+    "weight": 1
+  },
+  "jitter": 0,
+  "defaults": {
+    "color": "gray",
+    "shape": "irregular",
+    "size": "medium",
+    "prefix": "prefix_2",
+    "suffix": "suffix_5",
+    "template": "catalog"
+  },
+  "parts": {
+    "colors": [
+      {
+        "id": "red",
+        "text": "赤い",
+        "value": 8,
+        "weight": 0
+      },
+      {
+        "id": "blue",
+        "text": "青い",
+        "value": 7,
+        "weight": 0
+      },
+      {
+        "id": "green",
+        "text": "緑の",
+        "value": 6,
+        "weight": 0
+      },
+      {
+        "id": "yellow",
+        "text": "黄色い",
+        "value": 7,
+        "weight": 0
+      },
+      {
+        "id": "white",
+        "text": "白い",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "black",
+        "text": "黒い",
+        "value": 5,
+        "weight": 0
+      },
+      {
+        "id": "brown",
+        "text": "茶色い",
+        "value": 3,
+        "weight": 0
+      },
+      {
+        "id": "pink",
+        "text": "桃色の",
+        "value": 8,
+        "weight": 0
+      },
+      {
+        "id": "purple",
+        "text": "紫の",
+        "value": 9,
+        "weight": 0
+      },
+      {
+        "id": "orange",
+        "text": "橙色の",
+        "value": 7,
+        "weight": 0
+      },
+      {
+        "id": "gray",
+        "text": "灰色の",
+        "value": 3,
+        "weight": 0
+      },
+      {
+        "id": "clear",
+        "text": "透ける",
+        "value": 10,
+        "weight": 0
+      }
+    ],
+    "shapes": [
+      {
+        "id": "round",
+        "text": "丸石",
+        "value": 8,
+        "weight": 2
+      },
+      {
+        "id": "pointed",
+        "text": "尖塔",
+        "value": 9,
+        "weight": 3
+      },
+      {
+        "id": "ring",
+        "text": "環",
+        "value": 10,
+        "weight": 1
+      },
+      {
+        "id": "flat",
+        "text": "薄板",
+        "value": 6,
+        "weight": 1
+      },
+      {
+        "id": "box",
+        "text": "箱",
+        "value": 8,
+        "weight": 3
+      },
+      {
+        "id": "branch",
+        "text": "枝",
+        "value": 7,
+        "weight": 1
+      },
+      {
+        "id": "column",
+        "text": "柱",
+        "value": 8,
+        "weight": 3
+      },
+      {
+        "id": "irregular",
+        "text": "かけら",
+        "value": 4,
+        "weight": 2
+      }
+    ],
+    "sizes": [
+      {
+        "id": "tiny",
+        "text": "極小の",
+        "value": 2,
+        "weight": 0
+      },
+      {
+        "id": "small",
+        "text": "小さな",
+        "value": 4,
+        "weight": 1
+      },
+      {
+        "id": "medium",
+        "text": "手ごろな",
+        "value": 8,
+        "weight": 3
+      },
+      {
+        "id": "large",
+        "text": "大きな",
+        "value": 16,
+        "weight": 6
+      },
+      {
+        "id": "huge",
+        "text": "巨大な",
+        "value": 32,
+        "weight": 12
+      }
+    ],
+    "prefixes": [
+      {
+        "id": "prefix_0",
+        "text": "星渡りの",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "prefix_1",
+        "text": "船倉育ちの",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "prefix_2",
+        "text": "未登録の",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "prefix_3",
+        "text": "帰港待ちの",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "prefix_4",
+        "text": "測定拒否の",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "prefix_5",
+        "text": "無言の",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "prefix_6",
+        "text": "拾われ待ちの",
+        "value": 4,
+        "weight": 0
+      },
+      {
+        "id": "prefix_7",
+        "text": "航路外の",
+        "value": 4,
+        "weight": 0
+      }
+    ],
+    "suffixes": [
+      {
+        "id": "suffix_0",
+        "text": "観測器",
+        "value": 5,
+        "weight": 1
+      },
+      {
+        "id": "suffix_1",
+        "text": "封印核",
+        "value": 5,
+        "weight": 1
+      },
+      {
+        "id": "suffix_2",
+        "text": "予備部品",
+        "value": 5,
+        "weight": 1
+      },
+      {
+        "id": "suffix_3",
+        "text": "補給庫",
+        "value": 5,
+        "weight": 1
+      },
+      {
+        "id": "suffix_4",
+        "text": "案内標",
+        "value": 5,
+        "weight": 1
+      },
+      {
+        "id": "suffix_5",
+        "text": "標本",
+        "value": 5,
+        "weight": 1
+      },
+      {
+        "id": "suffix_6",
+        "text": "護符",
+        "value": 5,
+        "weight": 1
+      },
+      {
+        "id": "suffix_7",
+        "text": "積荷",
+        "value": 5,
+        "weight": 1
+      }
+    ]
+  },
+  "templates": [
+    {
+      "id": "catalog",
+      "pattern": "{prefix}{size}{color}{shape}{suffix}",
+      "type": "function_misread",
+      "value": 5,
+      "weight": 0
+    },
+    {
+      "id": "relic",
+      "pattern": "{prefix}{color}{shape}の{size}{suffix}",
+      "type": "scale_myth",
+      "value": 5,
+      "weight": 0
+    },
+    {
+      "id": "inventory",
+      "pattern": "{size}{suffix}・{prefix}{color}{shape}",
+      "type": "economic_delusion",
+      "value": 5,
+      "weight": 0
+    }
+  ],
+  "selection": {
+    "normalize": "NFKC, trim, lowercase; use feature IDs, not translated display strings",
+    "unknownColor": "gray",
+    "unknownShape": "irregular",
+    "unknownSize": "medium",
+    "missingPrefix": "prefix_2",
+    "missingSuffix": "suffix_5",
+    "missingTemplate": "catalog",
+    "priceRule": "value = base.value + color.value + shape.value + size.value + prefix.value + suffix.value + template.value",
+    "weightRule": "weight = max(1, base.weight + color.weight + shape.weight + size.weight + prefix.weight + suffix.weight + template.weight)",
+    "maxCarriersRule": "maxCarriers = weight + ceil(weight / 2)",
+    "repeatability": "Same color, shape and size IDs always produce the same value, weight and maxCarriers; prefixes, suffixes and name templates carry equal valuation contributions so changing only wording never changes appraisal.",
+    "imageSizeRule": "size means the visible target size in the image; do not infer real mass from pixels",
+    "descriptionRule": "Choose the description template whose id equals selected name template id; replace all slots and then world placeholders"
+  },
+  "descriptionTemplates": [
+    {
+      "id": "catalog",
+      "text": "{ship}は「{name}」と仮登録しました。{color}{shape}に似た輪郭を観測しましたが、素材も用途も判定不能です。{planet}の観測器として再利用できるか調べます。まず、何を測る器具なのかを決める会議から始めましょう。"
+    },
+    {
+      "id": "relic",
+      "text": "{ship}は「{name}」と仮称します。{color}{shape}に似た輪郭から、現地の儀礼や保管に関わる品と推定しました。{planet}なら由来不明の展示棚に収まるでしょう。展示札だけは、もう立派なものが完成しています。"
+    },
+    {
+      "id": "inventory",
+      "text": "{ship}は「{name}」を在庫候補として記録しました。{color}{shape}に似た輪郭以外、材質も用途も分かりません。{boss}は{planet}での売上を予測しています。分かっていないことの数より、注文予定数の方が多いようです。"
+    }
+  ],
+  "comments": {
+    "analysis": [
+      "輪郭と色だけを使った暫定分類です。{ship}の確信度まで一緒に大きくしないでください。",
+      "実物の用途は不明です。{captain}の観察で分かった部分から分類を更新しましょう。"
+    ],
+    "boss": [
+      "何か分からんが、説明札は大きく書くのじゃ！",
+      "用途が分からないなら、用途募集つきの商品にすればよい！"
+    ]
+  },
+  "minimumCombinations": 30720,
+  "totalCombinations": 92160
+}

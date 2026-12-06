@@ -1,0 +1,15 @@
+{
+  "name": "rojiura-collection-room",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "assets": "node tools/make-assets.mjs && node tools/make-qr.mjs",
+    "start": "serve ."
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "qrcode": "1.5.4",
+    "serve": "14.2.8"
+  }
+}

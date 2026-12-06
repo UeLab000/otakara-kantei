@@ -1,0 +1,21 @@
+Runtime recognition libraries (fetched from pinned CDN URLs; not bundled):
+TensorFlow.js 4.22.0, Copyright Google LLC, Apache License 2.0.
+https://github.com/tensorflow/tfjs
+https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js
+
+MobileNet package 2.1.1 and ImageNet class-label list, Copyright 2019 Google LLC,
+Apache License 2.0. The local label-map.json derives exact labels from:
+https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.1/dist/imagenet_classes.js
+https://github.com/tensorflow/tfjs-models/tree/master/mobilenet
+
+Model: Google MobileNet V2, alpha 1.0, 224 classification, model revision 2.
+https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/classification/2
+The model is downloaded from the publisher; Google may redirect the request
+through Kaggle / Google Cloud Storage. No user images are uploaded.
+
+Apache License 2.0 is included as APACHE-2.0.txt in this directory.
+Training dataset terms are distinct from software/model license terms.
+
+Application artwork, CSS illustration, OGP SVG, card design, and synthesized
+short sound effects were created for this application. No game media or
+external sound recordings are included. Photographs belong to their uploaders.

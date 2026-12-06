@@ -2,42 +2,43 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>路地裏収蔵室 | いつもの物を、未知の珍品に。</title>
-  <meta name="description" content="机の上の小さなものを撮影して、ふしぎな珍品に。写真は端末内で鑑定。無料の創作アプリです。">
-  <meta property="og:type" content="website"><meta property="og:title" content="路地裏収蔵室">
-  <meta property="og:description" content="いつもの物を、未知の珍品に。あなたの日常を一枚の登録票に。">
+  <title>ちいさな星の鑑定船 | 地球のふつうは、宇宙のお宝。</title>
+  <meta name="description" content="地球に不時着した小さな宇宙人たち。身近なものを回収して、解析船でお宝鑑定。写真は端末内で処理する無料の創作アプリです。">
+  <meta property="og:type" content="website"><meta property="og:title" content="ちいさな星の鑑定船">
+  <meta property="og:description" content="地球のふつうは、宇宙のお宝。ちいさな乗組員と、あなたの日常を回収・解析しよう。">
   <meta property="og:url" content="https://uelab000.github.io/otakara-kantei/">
-  <meta property="og:image" content="https://uelab000.github.io/otakara-kantei/assets/ogp.png">
-  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="路地裏収蔵室。いつもの物を、未知の珍品に。">
-  <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f3efe6">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="src/style.css">
+  <meta property="og:image" content="https://uelab000.github.io/otakara-kantei/assets/ogp.png?v=space2">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ちいさな星の鑑定船。地球のふつうは、宇宙のお宝。">
+  <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#101f29">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="src/style.css"><link rel="stylesheet" href="src/space.css">
   <script type="module" src="src/js/main.js"></script>
 </head>
 <body>
   <div class="shell">
-    <header><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">収</span><span>路地裏収蔵室<small>THE EVERYDAY ARCHIVE</small></span></a><span class="edition">個人収蔵所<br>受付中 <i></i></span></header>
+    <header><a class="brand" href="./"><img class="brand-mark" src="assets/mark.svg" alt=""><span>ちいさな星の鑑定船<small>SMALL CREW · BIG DISCOVERIES</small></span></a><span class="edition">EARTH<br>通信良好 <i></i></span></header>
     <main id="main">
       <section id="home" class="view">
-        <div class="eyebrow">日常採集 / COLLECTION 001</div>
-        <h1>そのへんに、<br>まだ見ぬ<span>お宝。</span></h1>
-        <p class="intro">机の上、かばんの底、いつもの場所。<br>何でもないものに、ちょっと大げさな名前を。</p>
-        <div class="specimen" aria-hidden="true"><div class="orbit"></div><div class="paperclip"></div><span class="spec-label">標本 001 — 名もなき日用品</span><span class="stamp">未<br>鑑定</span><span class="coordinate">35° EVERYDAY / FOUND HERE</span></div>
-        <label class="button primary file-button" for="photo">＋ 撮影して鑑定する</label>
+        <div class="eyebrow">FIELD LOG / 地球・不時着地点</div>
+        <h1>地球のふつうは、<br><span>宇宙のお宝。</span></h1>
+        <p class="intro">あなたの机は、私たちの未知の惑星。<br>ちいさな乗組員と、不思議なものを回収しよう。</p>
+        <div class="specimen"><img src="assets/ship.svg" alt="回収口を開いたオリジナルの解析船と、小さな宇宙人の乗組員"><span class="spec-label" data-world="ship">解析船 接続待機</span><span class="coordinate">HULL 98% / CREW READY</span></div>
+        <div class="crew-message"><span class="crew-light" aria-hidden="true"></span><p><span data-world="captain">船長</span>より<br>「まずは身近なものを、ひとつ頼む！」</p></div>
+        <label class="button primary file-button" for="photo">＋ 撮影して、船に送る</label>
         <input id="photo" type="file" accept="image/*" capture="environment" class="file-input">
         <p class="privacy">⌁ 画像は端末外に送信しません</p>
         <button id="previous" class="text-button" hidden>前回の鑑定結果を見る ↗</button>
-        <div class="steps"><span><b>01</b> ひとつ撮る</span><span><b>02</b> 名前がつく</span><span><b>03</b> 誰かに見せる</span></div>
+        <div class="steps"><span><b>01 / COLLECT</b> 地球で回収</span><span><b>02 / ANALYZE</b> 船内で解析</span><span><b>03 / DISCOVER</b> お宝を発見</span></div>
       </section>
       <section id="confirm" class="view" hidden>
-        <div class="eyebrow">01 / 採集品の確認</div><h2 tabindex="-1">この発見を、登録しますか。</h2>
+        <div class="eyebrow">01 / 回収対象の確認</div><h2 tabindex="-1">この物体を、回収しますか。</h2>
         <div class="photo-frame"><img id="preview" alt="選んだ鑑定用の写真"><span class="corners" aria-hidden="true"></span></div>
         <p>ひとつの物を中央に、大きく。<br>顔・住所・書類などの写り込みも確認してください。</p>
         <div class="settings"><label><input id="sound" type="checkbox"> 効果音</label><label><input id="vibration" type="checkbox"> 振動</label></div>
-        <button id="appraise" class="button primary">これを鑑定する →</button><button id="retake" class="text-button">選び直す</button>
+        <button id="appraise" class="button primary">回収して、解析する →</button><button id="retake" class="text-button">選び直す</button>
         <p class="fine">写真の認識は端末内で処理します。初回は認識モデルのダウンロードに時間がかかります。</p>
       </section>
       <section id="working" class="view" hidden>
-        <div class="eyebrow">02 / 収蔵室にて</div><h2 id="work-title" tabindex="-1">写っているものを確認中</h2>
+        <div class="eyebrow">02 / 船内認識モジュール</div><h2 id="work-title" tabindex="-1">写っているものを確認中</h2>
         <div class="photo-frame scanning"><img id="scan-photo" alt="鑑定中の採集品"><span class="scan-line" aria-hidden="true"></span></div>
         <p id="work-status" role="status">認識モデルを準備しています。画像は送信しません。</p>
         <button id="cancel" class="text-button">中止する</button>
@@ -47,26 +48,33 @@
         </div>
       </section>
       <section id="result" class="view" hidden>
-        <div class="result-heading"><span class="eyebrow">03 / 珍品登録票</span><button id="skip" class="text-button" hidden>結果へ →</button></div>
-        <article id="result-card"><div class="card-top"><span>ROJIURA COLLECTION</span><span id="ticket-number"></span></div>
-          <div class="result-photo-wrap"><img id="result-photo" alt="登録した採集品"><div class="registered">登録済</div></div>
+        <div class="result-heading"><span class="eyebrow">03 / 船内解析レポート</span><button id="skip" class="text-button" hidden>タップで結果へ →</button></div>
+        <div id="recovery-stage" class="recovery-stage" hidden aria-hidden="true">
+          <div class="stage-header"><span data-world="ship">解析船</span><span id="stage-code">COLLECTION LINK</span></div>
+          <div class="recovery-scene"><div class="intake-halo"></div><img class="intake-ship" src="assets/ship.svg" alt=""><div class="transfer-ray"></div><img id="recovery-photo" alt=""></div>
+          <div class="stage-readout"><span id="stage-label">回収口を開放</span><strong id="stage-title">回収開始</strong><p id="stage-detail">物体を船内へ取り込みます。</p></div>
+          <div class="instruments"><span>OPTICAL <b id="optical-meter">● ● ○ ○</b></span><span>CATALOG <b id="catalog-meter">STANDBY</b></span><span>CREW <b>READY</b></span></div>
+          <div class="sequence-track"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <article id="result-card"><div class="card-top"><span>EARTH SALVAGE / ANALYSIS</span><span id="ticket-number"></span></div>
+          <div class="result-photo-wrap"><img id="result-photo" alt="回収した物体"><div class="registered">解析完了</div></div>
           <p id="series" class="eyebrow"></p><h2 id="treasure-name" tabindex="-1"></h2>
           <div class="values"><strong id="price"></strong><span id="weight"></span></div><p id="carriers" class="fine"></p>
-          <p id="source-note" class="source-note"></p><div class="note"><span class="note-label">解析室の観察メモ</span><p id="description"></p><p id="analysis" class="fine"></p></div>
-          <div class="boss"><span class="note-label">社長からひとこと</span><p id="comment"></p></div>
+          <p id="source-note" class="source-note"></p><div class="note"><span class="note-label">解析船の観察メモ</span><p id="description"></p><p id="analysis" class="fine"></p></div>
+          <div class="boss"><span class="note-label"><span data-world="boss">社長</span>からの通信</span><p id="comment"></p></div>
           <p class="fine fiction">名称・価値・重さは遊びのための架空設定です。<br>実物の査定・計量ではありません。換金できません。</p>
         </article>
-        <div id="result-actions"><button id="share-preview" class="button primary">登録票を画像にする ↗</button><a id="share-x" class="button secondary" target="_blank" rel="noopener noreferrer">Xに投稿する</a>
+        <div id="result-actions"><button id="share-preview" class="button primary">発見レポートを画像にする ↗</button><a id="share-x" class="button secondary" target="_blank" rel="noopener noreferrer">Xに投稿する</a>
           <label class="short-setting"><input id="short" type="checkbox"> 次回から演出を短く</label><button id="again" class="text-button">＋ もう一度鑑定</button><button id="forget" class="text-button fine">この端末の前回結果を削除</button></div>
       </section>
-      <section id="share" class="view" hidden><div class="eyebrow">持ち出し用 / 登録票</div><h2 tabindex="-1">この一枚を、おすそわけ。</h2>
-        <label class="short-setting"><input id="include-photo" type="checkbox"> 写真をカードに入れる</label><p class="fine">写真は初期状態では含みません。含める場合は写り込みと共有範囲を確認してください。</p>
-        <img id="share-image" alt="共有する登録票のプレビュー"><button id="share-file" class="button primary" disabled>画像を準備中…</button><button id="share-back" class="text-button">鑑定結果に戻る</button>
+      <section id="share" class="view" hidden><div class="eyebrow">TRANSMISSION / 発見レポート</div><h2 tabindex="-1">地球のお宝を、通信しよう。</h2>
+        <label class="short-setting"><input id="include-photo" type="checkbox"> 写真をカードに入れる</label><p class="fine">共有前に写り込みと共有範囲を確認してください。写真を外して作ることもできます。</p>
+        <img id="share-image" alt="共有する発見レポートのプレビュー"><button id="share-file" class="button primary" disabled>画像を準備中…</button><button id="share-back" class="text-button">鑑定結果に戻る</button>
         <p class="fine">Xの投稿画面には画像は自動添付されません。保存した画像を投稿時に添付してください。</p>
       </section>
       <p id="message" role="status" class="message"></p><div id="announce" class="sr-only" aria-live="polite"></div>
       <noscript>鑑定にはJavaScriptを有効にしてください。画像は端末内で処理します。</noscript>
     </main>
-    <footer><span>日常には、余白がある。</span><details><summary>この収蔵室について</summary><p>個人制作の非公式な創作アプリです。任天堂株式会社および関連する権利者による制作・監修・協賛を受けたものではなく、各社とは関係ありません。</p><p>画像は端末外に送信しません。認識用ライブラリ・モデルの取得には外部配信元への通信が発生します。直近の登録票1件と縮小写真のみ、このブラウザのlocalStorageに保存します。</p><p>認識は推測です。色以外の形・実物の大きさは推定せず、未知物は架空設定で登録します。</p><p>認識: TensorFlow.js / MobileNet（Apache-2.0）。<a href="https://github.com/tensorflow/tfjs-models/tree/master/mobilenet" target="_blank" rel="noopener noreferrer">モデル・ライセンス</a> / <a href="https://github.com/uelab000/otakara-kantei/issues" target="_blank" rel="noopener noreferrer">お問い合わせ・権利に関するご連絡</a></p></details><small>路地裏収蔵室 / EST. 2026</small></footer>
+    <footer><span>次の発見も、この地球で。</span><details><summary>この鑑定船について</summary><p>地球に不時着した小さな宇宙人たちが、修理中の解析船であなたの身近なものを回収する、オリジナルの物語です。「船に送る」は演出上の表現で、画像は端末内で処理します。</p><p>個人制作の非公式な創作アプリです。任天堂株式会社および関連する権利者による制作・監修・協賛を受けたものではなく、各社とは関係ありません。</p><p>画像は端末外に送信しません。認識用ライブラリ・モデルの取得には外部配信元への通信が発生します。直近の解析結果1件と縮小写真のみ、このブラウザのlocalStorageに保存します。</p><p>認識は推測です。色以外の形・実物の大きさは推定せず、未知物は架空設定で登録します。</p><p>認識: TensorFlow.js / MobileNet（Apache-2.0）。<a href="https://github.com/tensorflow/tfjs-models/tree/master/mobilenet" target="_blank" rel="noopener noreferrer">モデル・ライセンス</a> / <a href="https://github.com/uelab000/otakara-kantei/issues" target="_blank" rel="noopener noreferrer">お問い合わせ・権利に関するご連絡</a></p></details><small>ちいさな星の鑑定船 / EARTH MISSION</small></footer>
   </div>
 </body></html>

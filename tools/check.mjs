@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { appraise,recognitionDecision } from '../src/js/appraise.js';
+import { revealFrame,REVEAL_DURATION } from '../src/js/reveal.js';
 for(const name of await readdir('src/data'))if(name.endsWith('.json'))JSON.parse(await readFile('src/data/'+name,'utf8'));
 const [treasures,fallback,labelMap]=await Promise.all(['treasures','fallback','label-map'].map(async n=>JSON.parse(await readFile(`src/data/${n}.json`,'utf8'))));
 const data={treasures,fallback,labelMap}, ids=new Set(treasures.categories.map(c=>c.id));
@@ -22,3 +23,8 @@ assert.equal(appraise({predictions:[{className:a,probability:.3}]},{},'same',dat
 console.log(`PASS: JSON valid; ${Object.keys(labelMap.labels).length} labels reference ${new Set(Object.values(labelMap.labels)).size}/${ids.size} categories.`);
 console.log(`PASS: 20 representative labels + every category + fallback; ${count} appraisals; deterministic output, clean text, price within ±15%.`);
 console.log('PASS: low confidence, tie, insufficient alternatives => confirmation/fallback; high confidence + margin => automatic.');
+assert(REVEAL_DURATION>=5000&&REVEAL_DURATION<=8000);
+for(const [time,phase] of [[0,0],[1300,1],[2450,2],[3150,3],[4400,4],[5350,5],[6250,6]])assert.equal(revealFrame(time).phase,phase);
+assert.equal(revealFrame(3450).nameProgress,0);assert.equal(revealFrame(4150).nameProgress,1);
+assert.equal(revealFrame(4400).priceProgress,0);assert.equal(revealFrame(5100).priceProgress,1);assert(revealFrame(REVEAL_DURATION).done);
+console.log('PASS: 7100ms reveal: recovery → scan → series → name → price → description → boss; bounded text/count progress.');

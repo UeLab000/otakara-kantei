@@ -55,7 +55,7 @@ async function recognize(){const token=++generation;$('choices').hidden=true;$('
   const waiting=setTimeout(()=>{if(token===generation){$('work-status').textContent='少し時間がかかっています。種類を選ぶか、色から登録することもできます。';$('choices').hidden=false;$('candidates').replaceChildren();}},8000);
   let deadline;const timeout=new Promise((_,reject)=>{deadline=setTimeout(()=>reject(new Error('認識が時間内に完了しませんでした。')),45000);});
   try{const predictions=await Promise.race([classify(image.canvas),timeout]);if(token!==generation)return;const decision=recognitionDecision(predictions,data.labelMap);if(decision.automatic)conclude({categoryId:decision.categoryId});else offer(predictions,'認識結果は推測です。候補が違う場合は種類を選び直してください。');}
-  catch(e){if(token===generation)offer([],`${e.message} 明るい場所で撮り直すか、種類を選んで続けられます。`);}
+  catch(e){if(token===generation)offer([],`${e.message} 別の写真を添付するか、種類を選んで続けられます。`);}
   finally{clearTimeout(waiting);clearTimeout(deadline);}
 }
 async function selectFile(){const file=$('photo').files[0];if(!file)return;const token=++generation;stopAnimation();message('写真を準備しています…');try{const prepared=await prepareImage(file);if(token!==generation)return;image=prepared;$('manual').value='';$('preview').src=image.photo;show('confirm');}catch(e){message(e.message+' 別の写真やJPEG・PNGをお試しください。');}finally{$('photo').value='';}}
